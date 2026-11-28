@@ -23,8 +23,8 @@
     font-size: 75px; 
     background-color: white; 
     color: black; 
-    height: 81px; 
-    width: 81px;
+    height: 71px; 
+    width: 71px;
     line-height: auto;
     display: inline-block;
     text-align: center;
@@ -38,7 +38,7 @@
     font-size: 50px; 
     background-color: white; 
     color: black; 
-    height: 75px; 
+    height: 65px; 
     width: 100px;
     text-align: center;
     align-self: center;
@@ -47,7 +47,7 @@
 
 .label
 {
-    height: 75px;
+    height: 65px;
     width: 95%;
     text-align: center;
     display: inline-flex;
