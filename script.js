@@ -65,7 +65,7 @@ function AddCounter()
   };
   removeButton.setAttribute("type", "button");
   removeButton.innerHTML = "Remove";
-  
+
   box.appendChild(label);
   box.appendChild(document.createElement("br"));
   box.appendChild(subtractButton);
