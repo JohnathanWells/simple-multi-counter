@@ -1,0 +1,56 @@
+
+.box{
+    border: 1px solid;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-grow: 0;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.counter{
+    align-items: center;
+    align-content: center;
+    text-align: center;
+    border: 2px solid;
+    width: fit-content;
+    height: auto;
+}
+
+.counterButton
+{
+    font-size: 75px; 
+    background-color: white; 
+    color: black; 
+    height: 81px; 
+    width: 81px;
+    line-height: auto;
+    column-width: 80px;
+    display: inline-block;
+    text-align: center;
+    vertical-align: middle;
+    align-items: center;
+    align-self: flex-start;
+}
+
+.numberInput
+{
+    font-size: 50px; 
+    background-color: white; 
+    color: black; 
+    height: 75px; 
+    width: min-content;
+    text-align: center;
+    align-self: center;
+    vertical-align: middle;
+}
+
+.label
+{
+    height: 75px;
+    width: 95%;
+    text-align: center;
+    display: inline-flex;
+    font-size: large;
+}
